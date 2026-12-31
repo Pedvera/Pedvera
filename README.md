@@ -3,17 +3,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-light.svg" alt="Pedro Vera (@Pedvera) — Traduzco sistemas entre idiomas. Herramientas, juegos, traducciones y agentes. Código abierto desde Paraguay." width="100%">
+  <img src="assets/hero-light.svg" alt="Pedro Vera (@Pedvera) — Me apasiona crear y resolver problemas con código: software, automatizaciones y agentes de IA. También traduzco videojuegos al español desde Paraguay." width="100%">
 </picture>
 
 ## 01 · Sobre mí
 
-Soy **Pedro Vera**, desarrollador y traductor desde **Paraguay**. Convierto problemas en herramientas que se entienden: traducciones fan, juegos web para chicos, integraciones de agentes con MCP y aportes a proyectos open source.
+Soy **Pedro Vera**, desarrollador desde **Paraguay**. Me apasiona **crear y resolver problemas con código**: software, automatizaciones, agentes de IA, juegos web e integraciones con MCP. También trabajo en la **traducción de videojuegos al español**, como *Trails in the Sky the 3rd*.
 
 Me gusta el código que se puede **probar, explicar y compartir**. Trabajo en español, leo documentación en inglés y aprendo en público: cada proyecto de acá abajo tiene commits, issues y PRs reales.
 
 - 🌎 **Base:** Paraguay · UTC−3
-- 🧩 **Foco actual:** open source, traducción ES, agentes de IA y juegos web
+- 🧩 **Foco actual:** desarrollo de software, agentes de IA, automatizaciones y open source; traducción de juegos al español
 - 🟢 **Estado:** abierto a colaborar en proyectos con buen alcance y tests
 
 <picture>
