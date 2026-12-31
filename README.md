@@ -1,38 +1,39 @@
 <!-- Perfil de Pedvera · generado por profile/build_profile.py · snapshot 31·12·2026 -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=20261231e">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=20261231e">
-  <img src="assets/hero-light.svg?v=20261231e" alt="Pedvera dev — Pedro Vera (@Pedvera). Desarrollador aficionado por crear cosas, resolver problemas y ser parte de cosas grande. También traduce videojuegos al español desde Paraguay." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=20261231f">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=20261231f">
+  <img src="assets/hero-light.svg?v=20261231f" alt="Pedvera dev — Pedro Vera (@Pedvera). Desarrollador web y de software: crea páginas web, webapps y sistemas; automatizaciones, agentes de IA y traducción de videojuegos al español. Aficionado por crear cosas, resolver problemas y ser parte de cosas grande." width="100%">
 </picture>
 
 ## 01 · Sobre mí
 
-Soy **Pedro Vera**, desarrollador aficionado por crear cosas, resolver problemas y ser parte de cosas grande. Programo, diseño y transformo necesidades de negocio en software estable. También trabajo en la **traducción de videojuegos al español**, como *Trails in the Sky the 3rd*.
+Soy **Pedro Vera**, desarrollador aficionado por crear cosas, resolver problemas y ser parte de cosas grande. **Desarrollador web**: creo páginas web y webapps, además de sistemas de gestión, automatizaciones y agentes de IA. También trabajo en la **traducción de videojuegos al español**, como *Trails in the Sky the 3rd*.
 
 Me gusta el código que se puede **probar, explicar y compartir**. Tengo un enfoque práctico y orientado a resultados: entiendo el negocio, lo convierto en software y acompaño la puesta en producción.
 
 - 🌎 **Base:** Lambaré, Paraguay · UTC−3
 - 💼 **Experiencia:** +10 años en informática · actualmente en **Cofin S.A.**
-- 🧩 **Foco:** desarrollo .NET, diseño de interfaces y juegos, automatización, agentes de IA y open source
+- 🧩 **Foco:** desarrollo web y .NET, diseño de interfaces y juegos, automatización, agentes de IA y open source
 - 🟢 **Disponibilidad:** oportunidades remotas o híbridas (Paraguay y LATAM) y proyectos freelance · abierto a colaborar en open source
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/capabilities-dark.svg?v=20261231e">
-  <source media="(prefers-color-scheme: light)" srcset="assets/capabilities-light.svg?v=20261231e">
-  <img src="assets/capabilities-light.svg?v=20261231e" alt="Lo que hago: Programador (C#, .NET, WinForms, SQL Server, Oracle; sistemas a medida), Diseñador (interfaces, SVG, pixel art, juegos web y prototipos), Creativo (producto, juegos e IA) y Resuelvo (+10 años en informática; del negocio al software estable)." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/capabilities-dark.svg?v=20261231f">
+  <source media="(prefers-color-scheme: light)" srcset="assets/capabilities-light.svg?v=20261231f">
+  <img src="assets/capabilities-light.svg?v=20261231f" alt="Lo que hago: Desarrollador web y Programador (páginas web, webapps, C#, .NET, WinForms, SQL Server, Oracle, sistemas a medida), Diseñador (interfaces, SVG, pixel art, juegos web y prototipos), Creativo (producto, juegos e IA) y Resuelvo (+10 años en informática; del negocio al software estable)." width="100%">
 </picture>
 
 ## 02 · Lo que hago
 
-**Programador, diseñador y creativo.** Trabajo con **.NET (C#, WinForms, ASP.NET), SQL Server y Oracle**, y también con tecnologías web y de IA. Me muevo entre el código, el diseño y el producto:
+**Desarrollador web, programador, diseñador y creativo.** Creo **páginas web y webapps**, y también trabajo con **.NET (C#, WinForms, ASP.NET), SQL Server y Oracle** y tecnologías de IA. Me muevo entre el código, el diseño y el producto:
 
+- **Desarrollo web:** páginas web, webapps y aplicaciones a medida con React, TypeScript, HTML/CSS, JavaScript y SVG.
 - **Sistemas a medida:** desarrollo y mantenimiento de sistemas administrativos, contables y de gestión (clientes, movimientos, reportes).
 - **Bases de datos:** modelado, optimización de consultas, procedimientos almacenados y migraciones.
 - **Automatización e IA:** tareas internas, integraciones, agentes y asistentes con IA.
 - **Diseño y creatividad:** interfaces, ilustración SVG, pixel art, juegos web y experiencias interactivas.
 - **Soporte e infraestructura IT:** mantenimiento, diagnóstico y resolución de problemas en producción.
-- **Servicios:** desarrollo de software personalizado, consultoría de TI, bases de datos y desarrollo web.
+- **Servicios:** desarrollo web, software personalizado, consultoría de TI y bases de datos.
 
 ## 03 · Experiencia
 
@@ -41,9 +42,9 @@ Me gusta el código que se puede **probar, explicar y compartir**. Tengo un enfo
 - **Proyectos propios y open source** · Contribuciones mergeadas en `msoedov/mesa` y PRs en `mystmd`, `slow_cooker` y Digimon World 3: Definitive Edition; productos como Trails in the Sky the 3rd ES, Casita Chispa, PedIA y SIC Escrow × Camel-AI.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg?v=20261231e">
-  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard-light.svg?v=20261231e">
-  <img src="assets/dashboard-light.svg?v=20261231e" alt="Panel de señales: 469 contribuciones en el último año, 429 commits, 16 PRs, 26 seguidores, 12 repos públicos, 3 PRs mergeados, 13 abiertos. Lenguajes: Python 4, JavaScript 3, Go 2, TypeScript 1, C 1, Solidity 1." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg?v=20261231f">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard-light.svg?v=20261231f">
+  <img src="assets/dashboard-light.svg?v=20261231f" alt="Panel de señales: 469 contribuciones en el último año, 429 commits, 16 PRs, 26 seguidores, 12 repos públicos, 3 PRs mergeados, 13 abiertos. Lenguajes: Python 4, JavaScript 3, Go 2, TypeScript 1, C 1, Solidity 1." width="100%">
 </picture>
 
 ## 04 · Proyectos
@@ -93,9 +94,9 @@ Integración que expone las 15 acciones de SIC (escrow de tareas en USDC sobre B
 ## 06 · Caja de herramientas
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=20261231e">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg?v=20261231e">
-  <img src="assets/stack-light.svg?v=20261231e" alt="Caja de herramientas: .NET/C#, SQL Server, Oracle, ASP.NET/WinForms, TypeScript, JavaScript, Python, React, HTML5, SVG, Go, C, Solidity, Git, GitHub, Linux, Bash y Markdown." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=20261231f">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg?v=20261231f">
+  <img src="assets/stack-light.svg?v=20261231f" alt="Caja de herramientas: .NET/C#, SQL Server, Oracle, ASP.NET/WinForms, TypeScript, JavaScript, Python, React, HTML5, SVG, Go, C, Solidity, Git, GitHub, Linux, Bash y Markdown." width="100%">
 </picture>
 
 ## 07 · Contacto
@@ -103,7 +104,7 @@ Integración que expone las 15 acciones de SIC (escrow de tareas en USDC sobre B
 ¿Tenés un bug, una idea o un proyecto que pueda ayudar a traducir al español (o al código)? **Abrí un issue o un PR** en cualquiera de mis repositorios públicos. Respondo por ahí.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=20261231e">
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=20261231e">
-  <img src="assets/footer-light.svg?v=20261231e" alt="¿Construimos algo útil? Abrí un issue o un PR en cualquiera de mis repos." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=20261231f">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=20261231f">
+  <img src="assets/footer-light.svg?v=20261231f" alt="¿Construimos algo útil? Abrí un issue o un PR en cualquiera de mis repos." width="100%">
 </picture>
