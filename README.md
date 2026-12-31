@@ -1,28 +1,51 @@
 <!-- Perfil de Pedvera · generado por profile/build_profile.py · snapshot 31·12·2026 -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=20261231c">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=20261231c">
-  <img src="assets/hero-light.svg?v=20261231c" alt="Pedro Vera (@Pedvera) — Me apasiona crear y resolver problemas con código: software, automatizaciones y agentes de IA. También traduzco videojuegos al español desde Paraguay." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=20261231d">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=20261231d">
+  <img src="assets/hero-light.svg?v=20261231d" alt="Pedro Vera (@Pedvera) — Programador, diseñador y creativo. Me apasiona crear y resolver problemas con código: más de 10 años construyendo software, sistemas de gestión, automatizaciones y agentes de IA. También traduzco videojuegos al español desde Paraguay." width="100%">
 </picture>
 
 ## 01 · Sobre mí
 
-Soy **Pedro Vera**, desarrollador desde **Paraguay**. Me apasiona **crear y resolver problemas con código**: software, automatizaciones, agentes de IA, juegos web e integraciones con MCP. También trabajo en la **traducción de videojuegos al español**, como *Trails in the Sky the 3rd*.
+Soy **Pedro Vera**, ingeniero de software en **Lambaré, Paraguay**, con **más de 10 años en informática**. Me apasiona **crear y resolver problemas**: programo, diseño y transformo necesidades de negocio en software estable. También trabajo en la **traducción de videojuegos al español**, como *Trails in the Sky the 3rd*.
 
-Me gusta el código que se puede **probar, explicar y compartir**. Trabajo en español, leo documentación en inglés y aprendo en público: cada proyecto de acá abajo tiene commits, issues y PRs reales.
+Me gusta el código que se puede **probar, explicar y compartir**. Tengo un enfoque práctico y orientado a resultados: entiendo el negocio, lo convierto en software y acompaño la puesta en producción.
 
-- 🌎 **Base:** Paraguay · UTC−3
-- 🧩 **Foco actual:** desarrollo de software, agentes de IA, automatizaciones y open source; traducción de juegos al español
-- 🟢 **Estado:** abierto a colaborar en proyectos con buen alcance y tests
+- 🌎 **Base:** Lambaré, Paraguay · UTC−3
+- 💼 **Experiencia:** +10 años en informática · actualmente en **Cofin S.A.**
+- 🧩 **Foco:** desarrollo .NET, diseño de interfaces y juegos, automatización, agentes de IA y open source
+- 🟢 **Disponibilidad:** oportunidades remotas o híbridas (Paraguay y LATAM) y proyectos freelance · abierto a colaborar en open source
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg?v=20261231c">
-  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard-light.svg?v=20261231c">
-  <img src="assets/dashboard-light.svg?v=20261231c" alt="Panel de señales: 469 contribuciones en el último año, 429 commits, 16 PRs, 26 seguidores, 12 repos públicos, 3 PRs mergeados, 13 abiertos. Lenguajes: Python 4, JavaScript 3, Go 2, TypeScript 1, C 1, Solidity 1." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/capabilities-dark.svg?v=20261231d">
+  <source media="(prefers-color-scheme: light)" srcset="assets/capabilities-light.svg?v=20261231d">
+  <img src="assets/capabilities-light.svg?v=20261231d" alt="Lo que hago: Programador (C#, .NET, WinForms, SQL Server, Oracle; sistemas a medida), Diseñador (interfaces, SVG, pixel art, juegos web y prototipos), Creativo (producto, juegos e IA) y Resuelvo (+10 años en informática; del negocio al software estable)." width="100%">
 </picture>
 
-## 02 · Proyectos
+## 02 · Lo que hago
+
+**Programador, diseñador y creativo.** Trabajo con **.NET (C#, WinForms, ASP.NET), SQL Server y Oracle**, y también con tecnologías web y de IA. Me muevo entre el código, el diseño y el producto:
+
+- **Sistemas a medida:** desarrollo y mantenimiento de sistemas administrativos, contables y de gestión (clientes, movimientos, reportes).
+- **Bases de datos:** modelado, optimización de consultas, procedimientos almacenados y migraciones.
+- **Automatización e IA:** tareas internas, integraciones, agentes y asistentes con IA.
+- **Diseño y creatividad:** interfaces, ilustración SVG, pixel art, juegos web y experiencias interactivas.
+- **Soporte e infraestructura IT:** mantenimiento, diagnóstico y resolución de problemas en producción.
+
+## 03 · Experiencia
+
+- **Cofin S.A. — actualidad** · Desarrollo de software y sistemas de gestión (Paraguay).
+- **Desarrollo independiente — Sistema de gestión contable e inmobiliaria** para una empresa constructora: sistema funcional y estable, con procesos contables, gestión de propiedades y reportes; del relevamiento a la puesta en producción.
+- **Proyectos propios y open source** · Contribuciones mergeadas en `msoedov/mesa` y PRs en `mystmd`, `slow_cooker` y Digimon World 3: Definitive Edition; productos como Trails in the Sky the 3rd ES, Casita Chispa, PedIA y SIC Escrow × Camel-AI.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg?v=20261231d">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard-light.svg?v=20261231d">
+  <img src="assets/dashboard-light.svg?v=20261231d" alt="Panel de señales: 469 contribuciones en el último año, 429 commits, 16 PRs, 26 seguidores, 12 repos públicos, 3 PRs mergeados, 13 abiertos. Lenguajes: Python 4, JavaScript 3, Go 2, TypeScript 1, C 1, Solidity 1." width="100%">
+</picture>
+
+## 04 · Proyectos
 
 ### 01 — Trails in the Sky the 3rd · Traducción al español
 `Python` · `PSP` · `Traducción fan`
@@ -50,12 +73,12 @@ Integración que expone las 15 acciones de SIC (escrow de tareas en USDC sobre B
 <details>
 <summary><strong>Otros experimentos públicos</strong></summary>
 
-- [PedIA](https://github.com/Pedvera/PedIA) — asistente de IA con mascota digital estilo V-Pet (React + Groq + Vercel).
+- [PedIA](https://github.com/Pedvera/PedIA) — asistente de IA con mascota digital estilo V-Pet, con personalidad, pixel art y animaciones (React + Groq + Vercel).
 - [death-stranding-ui](https://github.com/Pedvera/death-stranding-ui) — experimento de interfaz con React + Vite.
 
 </details>
 
-## 03 · Open source upstream
+## 05 · Open source upstream
 
 | Proyecto | Aportes | Estado |
 |---|---|---|
@@ -66,20 +89,20 @@ Integración que expone las 15 acciones de SIC (escrow de tareas en USDC sobre B
 
 <sub>Los PRs abiertos están esperando revisión o aprobación de CI de los mantenedores. Los números del panel son un snapshot del 31·12·2026.</sub>
 
-## 04 · Caja de herramientas
+## 06 · Caja de herramientas
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=20261231c">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg?v=20261231c">
-  <img src="assets/stack-light.svg?v=20261231c" alt="Caja de herramientas: Python, TypeScript, JavaScript, Go, C, Solidity, React, HTML5, SVG, Git, GitHub, Linux, Bash y Markdown." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=20261231d">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg?v=20261231d">
+  <img src="assets/stack-light.svg?v=20261231d" alt="Caja de herramientas: .NET/C#, SQL Server, Oracle, ASP.NET/WinForms, TypeScript, JavaScript, Python, React, HTML5, SVG, Go, C, Solidity, Git, GitHub, Linux, Bash y Markdown." width="100%">
 </picture>
 
-## 05 · Contacto
+## 07 · Contacto
 
 ¿Tenés un bug, una idea o un proyecto que pueda ayudar a traducir al español (o al código)? **Abrí un issue o un PR** en cualquiera de mis repositorios públicos. Respondo por ahí.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=20261231c">
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=20261231c">
-  <img src="assets/footer-light.svg?v=20261231c" alt="¿Construimos algo útil? Abrí un issue o un PR en cualquiera de mis repos." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=20261231d">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=20261231d">
+  <img src="assets/footer-light.svg?v=20261231d" alt="¿Construimos algo útil? Abrí un issue o un PR en cualquiera de mis repos." width="100%">
 </picture>

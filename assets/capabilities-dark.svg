@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Lo que hace Pedro Vera: programador (C#, .NET, WinForms, SQL Server, Oracle, sistemas a medida), diseñador (interfaces, SVG, pixel art, juegos web y prototipos), creativo (producto, juegos e IA) y resolutivo (+10 años en informática, del negocio al software estable).">
+
+<defs>
+  <clipPath id="card"><rect x="1" y="1" width="1198" height="298" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+  <rect x="1" y="1" width="1198" height="298" rx="24" fill="#111614" stroke="#2D3A35" stroke-width="2"/>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="24" fill="none" stroke="#2D3A35" stroke-width="1" opacity=".6"/>
+  <path d="M16 22H28M22 16V28" stroke="#2D3A35" stroke-width="1.5" opacity=".9"/>
+<path d="M1172 22H1184M1178 16V28" stroke="#2D3A35" stroke-width="1.5" opacity=".9"/>
+<path d="M16 278H28M22 272V284" stroke="#2D3A35" stroke-width="1.5" opacity=".9"/>
+<path d="M1172 278H1184M1178 272V284" stroke="#2D3A35" stroke-width="1.5" opacity=".9"/>
+  <rect x="54" y="37" width="8" height="8" fill="#FF6B55"/>
+  <text x="73" y="47" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15.5" font-weight="700" letter-spacing="2.5" fill="#F3EEE2">LO QUE HAGO</text>
+  <text x="1146" y="47" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="13" letter-spacing="1.7" fill="#9BA8A1">PROGRAMADOR · DISEÑADOR · CREATIVO</text>
+  <path d="M54 68H1146" stroke="#2D3A35" stroke-width="1.3"/>
+  <g>
+  <rect x="54" y="86" width="262" height="180" rx="14" fill="#18201D" stroke="#2D3A35" stroke-width="1.3"/>
+  <text x="74" y="114" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="1.5" fill="#9BA8A1">01</text>
+  <circle cx="298" cy="110" r="4" fill="#4FB8EE"/>
+  <text x="74" y="160" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="30" font-weight="700" fill="#F3EEE2">C#</text>
+  <text x="124" y="142" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" fill="#F3EEE2">Programador</text>
+  <text x="124" y="166" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#9BA8A1">C# · .NET · WinForms</text>
+  <text x="124" y="184" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#9BA8A1">SQL Server · Oracle</text>
+  <path d="M74 210H296" stroke="#2D3A35" stroke-width="1.1"/>
+  <text x="74" y="236" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.3" fill="#4FB8EE">SISTEMAS A MEDIDA</text>
+</g><g>
+  <rect x="330" y="86" width="262" height="180" rx="14" fill="#18201D" stroke="#2D3A35" stroke-width="1.3"/>
+  <text x="350" y="114" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="1.5" fill="#9BA8A1">02</text>
+  <circle cx="574" cy="110" r="4" fill="#F4C95A"/>
+  <g transform="translate(346.00 130.00) scale(1.4167)" fill="#F3EEE2"><title>SVG</title><path d="M12 0c-1.497 0-2.749.965-3.248 2.17a3.45 3.45 0 00-.238 1.416 3.459 3.459 0 00-1.168-.834 3.508 3.508 0 00-1.463-.256 3.513 3.513 0 00-2.367 1.02c-1.06 1.058-1.263 2.625-.764 3.83.179.432.47.82.82 1.154a3.49 3.49 0 00-1.402.252C.965 9.251 0 10.502 0 12c0 1.497.965 2.749 2.17 3.248.437.181.924.25 1.414.236-.357.338-.65.732-.832 1.17-.499 1.205-.295 2.772.764 3.83 1.058 1.06 2.625 1.263 3.83.764.437-.181.83-.476 1.168-.832-.014.49.057.977.238 1.414C9.251 23.035 10.502 24 12 24c1.497 0 2.749-.965 3.248-2.17a3.45 3.45 0 00.238-1.416c.338.356.73.653 1.168.834 1.205.499 2.772.295 3.83-.764 1.06-1.058 1.263-2.625.764-3.83a3.459 3.459 0 00-.834-1.168 3.45 3.45 0 001.416-.238C23.035 14.749 24 13.498 24 12c0-1.497-.965-2.749-2.17-3.248a3.455 3.455 0 00-1.414-.236c.357-.338.65-.732.832-1.17.499-1.205.295-2.772-.764-3.83a3.513 3.513 0 00-2.367-1.02 3.508 3.508 0 00-1.463.256c-.437.181-.83.475-1.168.832a3.45 3.45 0 00-.238-1.414C14.749.965 13.498 0 12 0zm-.041 1.613a1.902 1.902 0 011.387 3.246v3.893L16.098 6A1.902 1.902 0 1118 7.902l-2.752 2.752h3.893a1.902 1.902 0 110 2.692h-3.893L18 16.098A1.902 1.902 0 1116.098 18l-2.752-2.752v3.893a1.902 1.902 0 11-2.692 0v-3.893L7.902 18A1.902 1.902 0 116 16.098l2.752-2.752H4.859a1.902 1.902 0 110-2.692h3.893L6 7.902A1.902 1.902 0 117.902 6l2.752 2.752V4.859a1.902 1.902 0 011.305-3.246z"/></g>
+  <text x="400" y="142" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" fill="#F3EEE2">Diseñador</text>
+  <text x="400" y="166" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#9BA8A1">Interfaces, SVG y pixel art;</text>
+  <text x="400" y="184" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#9BA8A1">juegos web y prototipos</text>
+  <path d="M350 210H572" stroke="#2D3A35" stroke-width="1.1"/>
+  <text x="350" y="236" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.3" fill="#F4C95A">CASITA CHISPA · PEDIA</text>
+</g><g>
+  <rect x="606" y="86" width="262" height="180" rx="14" fill="#18201D" stroke="#2D3A35" stroke-width="1.3"/>
+  <text x="626" y="114" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="1.5" fill="#9BA8A1">03</text>
+  <circle cx="850" cy="110" r="4" fill="#FF6B55"/>
+  <g transform="translate(622.00 130.00) scale(1.4167)"><path d="M12 2.5c.7 4.9 2.9 7.4 9 9.5-6.1 2.1-8.3 4.6-9 9.5-.7-4.9-2.9-7.4-9-9.5 6.1-2.1 8.3-4.6 9-9.5z" fill="#F3EEE2"/><circle cx="19.2" cy="4.8" r="1.4" fill="#F3EEE2"/></g>
+  <text x="676" y="142" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" fill="#F3EEE2">Creativo</text>
+  <text x="676" y="166" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#9BA8A1">Ideas que se vuelven</text>
+  <text x="676" y="184" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#9BA8A1">producto, juegos e IA.</text>
+  <path d="M626 210H848" stroke="#2D3A35" stroke-width="1.1"/>
+  <text x="626" y="236" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.3" fill="#FF6B55">PRODUCTO · JUEGOS · IA</text>
+</g><g>
+  <rect x="882" y="86" width="262" height="180" rx="14" fill="#18201D" stroke="#2D3A35" stroke-width="1.3"/>
+  <text x="902" y="114" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="1.5" fill="#9BA8A1">04</text>
+  <circle cx="1126" cy="110" r="4" fill="#6CC77B"/>
+  <g transform="translate(898.00 130.00) scale(1.4167)"><circle cx="12" cy="12" r="9" fill="none" stroke="#F3EEE2" stroke-width="1.8"/><path d="M7.5 12.3l3 3 6-6.6" fill="none" stroke="#F3EEE2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="952" y="142" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17" font-weight="700" fill="#F3EEE2">Resuelvo</text>
+  <text x="952" y="166" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#9BA8A1">+10 años en informática.</text>
+  <text x="952" y="184" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#9BA8A1">Del negocio al software.</text>
+  <path d="M902 210H1124" stroke="#2D3A35" stroke-width="1.1"/>
+  <text x="902" y="236" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.3" fill="#6CC77B">DATOS · AUTOMATIZACIÓN · IT</text>
+</g>
+</g>
+</svg>
