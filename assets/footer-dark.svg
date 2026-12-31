@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 170" width="1600" height="170" role="img" aria-label="¿Construimos algo útil? Abrí un issue o un PR en cualquiera de mis repos.">
+
+<defs>
+  <clipPath id="card"><rect x="1" y="1" width="1598" height="168" rx="28"/></clipPath>
+  <style><![CDATA[
+@keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes float2 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .45; } }
+.float { animation: float 5.2s ease-in-out infinite; }
+.float2 { animation: float2 6.4s ease-in-out infinite; }
+.float3 { animation: float 7.2s ease-in-out infinite; animation-delay: -2.2s; }
+.pulse { animation: pulse 2.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .float, .float2, .float3, .pulse { animation: none !important; } }
+]]></style>
+</defs>
+<g clip-path="url(#card)">
+  <rect x="1" y="1" width="1598" height="168" rx="28" fill="#111614" stroke="#2D3A35" stroke-width="2"/>
+<rect x="0.5" y="0.5" width="1599" height="169" rx="28" fill="none" stroke="#2D3A35" stroke-width="1" opacity=".6"/>
+  <path d="M20 26H32M26 20V32" stroke="#2D3A35" stroke-width="1.5" opacity=".9"/>
+<path d="M1568 26H1580M1574 20V32" stroke="#2D3A35" stroke-width="1.5" opacity=".9"/>
+<path d="M20 144H32M26 138V150" stroke="#2D3A35" stroke-width="1.5" opacity=".9"/>
+<path d="M1568 144H1580M1574 138V150" stroke="#2D3A35" stroke-width="1.5" opacity=".9"/>
+  <text x="72" y="74" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="44" font-weight="700" fill="#F3EEE2">¿Construimos algo <tspan font-style="italic">útil</tspan><tspan fill="#FF6B55">?</tspan></text>
+  <text x="72" y="114" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" letter-spacing="2" fill="#9BA8A1">ABRÍ UN ISSUE O UN PR EN CUALQUIERA DE MIS REPOS</text>
+
+  <!-- mini robot -->
+  <g transform="translate(1430 86)">
+    <rect x="-50" y="-46" width="100" height="68" rx="8" fill="#18201D" stroke="#F3EEE2" stroke-width="5"/>
+    <rect x="-27" y="-28" width="8" height="21" rx="3" fill="#F3EEE2"/>
+    <rect x="19" y="-28" width="8" height="21" rx="3" fill="#F3EEE2"/>
+    <path d="M-24 -6 Q0 18 24 -6" fill="none" stroke="#F3EEE2" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="0" cy="46" r="16" fill="#4FB8EE"/>
+    <circle cx="0" cy="46" r="5" fill="#FF6B55" class="pulse"/>
+  </g>
+  <circle cx="1336" cy="52" r="5" fill="#F4C95A" class="float"/>
+  <circle cx="1528" cy="66" r="4" fill="#F4C95A" class="float2"/>
+  <circle cx="1352" cy="112" r="4" fill="#F4C95A" class="float3"/>
+</g>
+</svg>

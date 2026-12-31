@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 580" width="1600" height="580" role="img" aria-label="Pedro Vera (@Pedvera), Paraguay. Traduzco sistemas entre idiomas: ES e idiomas, código y agentes. Open source, traducción fan, agentes de IA y juegos web.">
+
+<defs>
+  <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.4" fill="#DCD3C1" opacity=".7"/>
+  </pattern>
+  <clipPath id="card"><rect x="1" y="1" width="1598" height="578" rx="28"/></clipPath>
+  <style><![CDATA[
+@keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes float2 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .45; } }
+.float { animation: float 5.2s ease-in-out infinite; }
+.float2 { animation: float2 6.4s ease-in-out infinite; }
+.float3 { animation: float 7.2s ease-in-out infinite; animation-delay: -2.2s; }
+.pulse { animation: pulse 2.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .float, .float2, .float3, .pulse { animation: none !important; } }
+]]></style>
+</defs>
+<g clip-path="url(#card)">
+  <rect x="1" y="1" width="1598" height="578" rx="28" fill="#F7F2E7" stroke="#DCD3C1" stroke-width="2"/>
+<rect x="0.5" y="0.5" width="1599" height="579" rx="28" fill="none" stroke="#DCD3C1" stroke-width="1" opacity=".6"/>
+  <rect x="0" y="0" width="980" height="580" fill="url(#dots)" opacity=".75"/>
+  <path d="M20 26H32M26 20V32" stroke="#DCD3C1" stroke-width="1.5" opacity=".9"/>
+<path d="M1568 26H1580M1574 20V32" stroke="#DCD3C1" stroke-width="1.5" opacity=".9"/>
+<path d="M20 554H32M26 548V560" stroke="#DCD3C1" stroke-width="1.5" opacity=".9"/>
+<path d="M1568 554H1580M1574 548V560" stroke="#DCD3C1" stroke-width="1.5" opacity=".9"/>
+
+  <!-- meta superior -->
+  <text x="72" y="70" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="700" letter-spacing="3.2" fill="#1C2321">PEDRO VERA</text>
+  <circle cx="244" cy="64" r="5" fill="#E0523F"/>
+  <text x="262" y="70" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="19" letter-spacing="1.6" fill="#E0523F">@Pedvera</text>
+  <text x="1528" y="70" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17" letter-spacing="2.4" fill="#626D67">PARAGUAY · UTC−3</text>
+
+  <!-- titular -->
+  <text x="66" y="212" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="98" font-weight="700" letter-spacing="-2.8" fill="#1C2321">Traduzco sistemas</text>
+  <text x="66" y="326" font-family="Georgia, 'Times New Roman', 'DejaVu Serif', serif" font-size="98" font-weight="700" letter-spacing="-2.8" fill="#1C2321">entre <tspan font-style="italic">idiomas</tspan><tspan fill="#E0523F">.</tspan></text>
+
+  <!-- flujo -->
+  <text x="72" y="390" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" letter-spacing="2" fill="#1C2321">ES · IDIOMAS<tspan fill="#E0523F">  →  </tspan>CÓDIGO<tspan fill="#E0523F">  →  </tspan>AGENTES</text>
+
+  <text x="72" y="440" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#626D67">Herramientas, juegos, traducciones y agentes.</text>
+  <text x="72" y="472" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="21" fill="#626D67">Código abierto desde Paraguay para quien quiera construir.</text>
+
+  <!-- pie -->
+  <path d="M72 512H1528" stroke="#DCD3C1" stroke-width="1.5"/>
+  <text x="72" y="548" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#626D67">OPEN SOURCE</text>
+  <circle cx="222" cy="543" r="3.5" fill="#EFB93F"/>
+  <text x="240" y="548" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#626D67">TRADUCCIÓN FAN</text>
+  <circle cx="442" cy="543" r="3.5" fill="#2C9AD6"/>
+  <text x="460" y="548" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#626D67">AI AGENTS</text>
+  <circle cx="594" cy="543" r="3.5" fill="#58B368"/>
+  <text x="612" y="548" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#626D67">JUEGOS WEB</text>
+
+  <circle cx="1306" cy="543" r="5" fill="#58B368"/>
+  <text x="1528" y="548" text-anchor="end" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="14" letter-spacing="2" fill="#626D67">ABIERTO A COLABORAR</text>
+
+  <!-- robot: guiño al avatar -->
+  <g transform="rotate(-2 1260 300)">
+    <ellipse cx="1260" cy="512" rx="128" ry="10" fill="#58B368" opacity=".28"/>
+    <rect x="1092" y="112" width="336" height="214" rx="14" fill="#FFFDF7" stroke="#1C2321" stroke-width="9"/>
+    <rect x="1168" y="168" width="22" height="58" rx="9" fill="#1C2321"/>
+    <rect x="1330" y="168" width="22" height="58" rx="9" fill="#1C2321"/>
+    <path d="M1176 250 Q1260 328 1348 250" fill="none" stroke="#1C2321" stroke-width="9" stroke-linecap="round"/>
+    <rect x="1172" y="336" width="176" height="160" rx="20" fill="#FFFDF7" stroke="#1C2321" stroke-width="9"/>
+    <circle cx="1260" cy="408" r="35" fill="#2C9AD6"/>
+    <circle cx="1260" cy="408" r="11" fill="#E0523F" class="pulse"/>
+  </g>
+  <circle cx="1028" cy="136" r="8" fill="#EFB93F" class="float"/>
+  <circle cx="1492" cy="178" r="6" fill="#EFB93F" class="float2"/>
+  <circle cx="1040" cy="366" r="7" fill="#EFB93F" class="float3"/>
+  <circle cx="1484" cy="358" r="9" fill="#EFB93F" class="float2"/>
+  <circle cx="1318" cy="76" r="6" fill="#EFB93F" class="float"/>
+  <circle cx="1448" cy="472" r="5" fill="#EFB93F" class="float3"/>
+</g>
+</svg>
