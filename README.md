@@ -1,9 +1,9 @@
 <!-- Perfil de Pedvera · generado por profile/build_profile.py · snapshot 31·12·2026 -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-light.svg" alt="Pedro Vera (@Pedvera) — Me apasiona crear y resolver problemas con código: software, automatizaciones y agentes de IA. También traduzco videojuegos al español desde Paraguay." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=20261231c">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=20261231c">
+  <img src="assets/hero-light.svg?v=20261231c" alt="Pedro Vera (@Pedvera) — Me apasiona crear y resolver problemas con código: software, automatizaciones y agentes de IA. También traduzco videojuegos al español desde Paraguay." width="100%">
 </picture>
 
 ## 01 · Sobre mí
@@ -17,9 +17,9 @@ Me gusta el código que se puede **probar, explicar y compartir**. Trabajo en es
 - 🟢 **Estado:** abierto a colaborar en proyectos con buen alcance y tests
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard-light.svg">
-  <img src="assets/dashboard-light.svg" alt="Panel de señales: 469 contribuciones en el último año, 429 commits, 16 PRs, 26 seguidores, 12 repos públicos, 3 PRs mergeados, 13 abiertos. Lenguajes: Python 4, JavaScript 3, Go 2, TypeScript 1, C 1, Solidity 1." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg?v=20261231c">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard-light.svg?v=20261231c">
+  <img src="assets/dashboard-light.svg?v=20261231c" alt="Panel de señales: 469 contribuciones en el último año, 429 commits, 16 PRs, 26 seguidores, 12 repos públicos, 3 PRs mergeados, 13 abiertos. Lenguajes: Python 4, JavaScript 3, Go 2, TypeScript 1, C 1, Solidity 1." width="100%">
 </picture>
 
 ## 02 · Proyectos
@@ -69,9 +69,9 @@ Integración que expone las 15 acciones de SIC (escrow de tareas en USDC sobre B
 ## 04 · Caja de herramientas
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img src="assets/stack-light.svg" alt="Caja de herramientas: Python, TypeScript, JavaScript, Go, C, Solidity, React, HTML5, SVG, Git, GitHub, Linux, Bash y Markdown." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=20261231c">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg?v=20261231c">
+  <img src="assets/stack-light.svg?v=20261231c" alt="Caja de herramientas: Python, TypeScript, JavaScript, Go, C, Solidity, React, HTML5, SVG, Git, GitHub, Linux, Bash y Markdown." width="100%">
 </picture>
 
 ## 05 · Contacto
@@ -79,7 +79,7 @@ Integración que expone las 15 acciones de SIC (escrow de tareas en USDC sobre B
 ¿Tenés un bug, una idea o un proyecto que pueda ayudar a traducir al español (o al código)? **Abrí un issue o un PR** en cualquiera de mis repositorios públicos. Respondo por ahí.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-  <img src="assets/footer-light.svg" alt="¿Construimos algo útil? Abrí un issue o un PR en cualquiera de mis repos." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=20261231c">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=20261231c">
+  <img src="assets/footer-light.svg?v=20261231c" alt="¿Construimos algo útil? Abrí un issue o un PR en cualquiera de mis repos." width="100%">
 </picture>
