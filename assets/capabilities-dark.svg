@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Lo que hace Pedvera dev: desarrollador web y programador (páginas web, webapps, C#, .NET, WinForms, SQL Server, Oracle, sistemas a medida), diseñador (interfaces, SVG, pixel art, juegos web y prototipos), creativo (producto, juegos e IA) y resolutivo (+10 años en informática, del negocio al software estable).">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Lo que hace Pedvera dev: desarrollador web y programador (páginas web, webapps, SaaS como Gastro, C#, .NET, WinForms, SQL Server, Oracle, sistemas a medida), diseñador (interfaces, SVG, pixel art, juegos web y prototipos), creativo (producto, juegos e IA) y resolutivo (+10 años en informática, del negocio al software estable).">
 
 <defs>
   <clipPath id="card"><rect x="1" y="1" width="1198" height="298" rx="24"/></clipPath>
@@ -24,7 +24,7 @@
   <text x="124" y="166" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#9BA8A1">C# · .NET · WinForms</text>
   <text x="124" y="184" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#9BA8A1">SQL Server · Oracle · Web</text>
   <path d="M74 210H296" stroke="#2D3A35" stroke-width="1.1"/>
-  <text x="74" y="236" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.3" fill="#4FB8EE">SOFTWARE · WEB · SISTEMAS</text>
+  <text x="74" y="236" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.3" fill="#4FB8EE">SOFTWARE · WEB · SAAS</text>
 </g><g>
   <rect x="330" y="86" width="262" height="180" rx="14" fill="#18201D" stroke="#2D3A35" stroke-width="1.3"/>
   <text x="350" y="114" font-family="ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="1.5" fill="#9BA8A1">02</text>
