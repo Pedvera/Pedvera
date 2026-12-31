@@ -32,6 +32,7 @@ Me gusta el código que se puede **probar, explicar y compartir**. Tengo un enfo
 - **Automatización e IA:** tareas internas, integraciones, agentes y asistentes con IA.
 - **Diseño y creatividad:** interfaces, ilustración SVG, pixel art, juegos web y experiencias interactivas.
 - **Soporte e infraestructura IT:** mantenimiento, diagnóstico y resolución de problemas en producción.
+- **Servicios:** desarrollo de software personalizado, consultoría de TI, bases de datos y desarrollo web.
 
 ## 03 · Experiencia
 
