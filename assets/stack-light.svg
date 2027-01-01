@@ -5,10 +5,9 @@
   <clipPath id="card"><rect x="1" y="1" width="1198" height="538" rx="24"/></clipPath>
 </defs>
 <g clip-path="url(#card)">
-  <rect x="1" y="1" width="1198" height="538" rx="24" fill="#F7F2E7" stroke="#DCD3C1" stroke-width="2"/>
-<rect x="0.5" y="0.5" width="1199" height="539" rx="24" fill="none" stroke="#DCD3C1" stroke-width="1" opacity=".6"/>
+  <path d="M 25 1 H 1167 L 1199 33 V 515 Q 1199 539 1175 539 H 25 Q 1 539 1 515 V 25 Q 1 1 25 1 Z" fill="#F7F2E7" stroke="#DCD3C1" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 1167 1 L 1167 33 L 1199 33 Z" fill="#F1EADB" stroke="#DCD3C1" stroke-width="1.4" stroke-linejoin="round"/>
   <path d="M16 22H28M22 16V28" stroke="#DCD3C1" stroke-width="1.5" opacity=".9"/>
-<path d="M1172 22H1184M1178 16V28" stroke="#DCD3C1" stroke-width="1.5" opacity=".9"/>
 <path d="M16 518H28M22 512V524" stroke="#DCD3C1" stroke-width="1.5" opacity=".9"/>
 <path d="M1172 518H1184M1178 512V524" stroke="#DCD3C1" stroke-width="1.5" opacity=".9"/>
   <rect x="54" y="37" width="8" height="8" fill="#2C9AD6"/>

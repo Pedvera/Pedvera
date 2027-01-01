@@ -1,9 +1,9 @@
 <!-- Perfil de Pedvera · generado por profile/build_profile.py · snapshot 31·12·2026 -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=20261231g">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=20261231g">
-  <img src="assets/hero-light.svg?v=20261231g" alt="Pedvera dev — Pedro Vera (@Pedvera). Desarrollador web y de software: crea páginas web, webapps y SaaS como Gastro; automatizaciones, agentes de IA y traducción de videojuegos al español. Aficionado por crear cosas, resolver problemas y ser parte de cosas grande." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=20261231h">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=20261231h">
+  <img src="assets/hero-light.svg?v=20261231h" alt="Pedvera dev — Pedro Vera (@Pedvera). Desarrollador web y de software: crea páginas web, webapps y SaaS como Gastro; automatizaciones, agentes de IA y traducción de videojuegos al español. Aficionado por crear cosas, resolver problemas y ser parte de cosas grande." width="100%">
 </picture>
 
 ## 01 · Sobre mí
@@ -18,9 +18,9 @@ Me gusta el código que se puede **probar, explicar y compartir**. Tengo un enfo
 - 🟢 **Disponibilidad:** oportunidades remotas o híbridas (Paraguay y LATAM) y proyectos freelance · abierto a colaborar en open source
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/capabilities-dark.svg?v=20261231g">
-  <source media="(prefers-color-scheme: light)" srcset="assets/capabilities-light.svg?v=20261231g">
-  <img src="assets/capabilities-light.svg?v=20261231g" alt="Lo que hago: Desarrollador web y Programador (páginas web, webapps, SaaS como Gastro, C#, .NET, WinForms, SQL Server, Oracle, sistemas a medida), Diseñador (interfaces, SVG, pixel art, juegos web y prototipos), Creativo (producto, juegos e IA) y Resuelvo (+10 años en informática; del negocio al software estable)." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/capabilities-dark.svg?v=20261231h">
+  <source media="(prefers-color-scheme: light)" srcset="assets/capabilities-light.svg?v=20261231h">
+  <img src="assets/capabilities-light.svg?v=20261231h" alt="Lo que hago: Desarrollador web y Programador (páginas web, webapps, SaaS como Gastro, C#, .NET, WinForms, SQL Server, Oracle, sistemas a medida), Diseñador (interfaces, SVG, pixel art, juegos web y prototipos), Creativo (producto, juegos e IA) y Resuelvo (+10 años en informática; del negocio al software estable)." width="100%">
 </picture>
 
 ## 02 · Lo que hago
@@ -43,9 +43,9 @@ Me gusta el código que se puede **probar, explicar y compartir**. Tengo un enfo
 - **Proyectos propios y open source** · Contribuciones mergeadas en `msoedov/mesa` y PRs en `mystmd`, `slow_cooker` y Digimon World 3: Definitive Edition; productos como Trails in the Sky the 3rd ES, Casita Chispa, PedIA y SIC Escrow × Camel-AI.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg?v=20261231g">
-  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard-light.svg?v=20261231g">
-  <img src="assets/dashboard-light.svg?v=20261231g" alt="Panel de señales: 469 contribuciones en el último año, 429 commits, 16 PRs, 26 seguidores, 12 repos públicos, 3 PRs mergeados, 13 abiertos. Lenguajes: Python 4, JavaScript 3, Go 2, TypeScript 1, C 1, Solidity 1." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dashboard-dark.svg?v=20261231h">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dashboard-light.svg?v=20261231h">
+  <img src="assets/dashboard-light.svg?v=20261231h" alt="Panel de señales: 469 contribuciones en el último año, 429 commits, 16 PRs, 26 seguidores, 12 repos públicos, 3 PRs mergeados, 13 abiertos. Lenguajes: Python 4, JavaScript 3, Go 2, TypeScript 1, C 1, Solidity 1." width="100%">
 </picture>
 
 ## 04 · Proyectos
@@ -104,9 +104,9 @@ Integración que expone las 15 acciones de SIC (escrow de tareas en USDC sobre B
 ## 06 · Caja de herramientas
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=20261231g">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg?v=20261231g">
-  <img src="assets/stack-light.svg?v=20261231g" alt="Caja de herramientas: .NET/C#, SQL Server, Oracle, ASP.NET/WinForms, TypeScript, JavaScript, Python, React, HTML5, SVG, Go, C, Solidity, Git, GitHub, Linux, Bash y Markdown." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=20261231h">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg?v=20261231h">
+  <img src="assets/stack-light.svg?v=20261231h" alt="Caja de herramientas: .NET/C#, SQL Server, Oracle, ASP.NET/WinForms, TypeScript, JavaScript, Python, React, HTML5, SVG, Go, C, Solidity, Git, GitHub, Linux, Bash y Markdown." width="100%">
 </picture>
 
 ## 07 · Contacto
@@ -114,7 +114,7 @@ Integración que expone las 15 acciones de SIC (escrow de tareas en USDC sobre B
 ¿Tenés un bug, una idea o un proyecto que pueda ayudar a traducir al español (o al código)? **Abrí un issue o un PR** en cualquiera de mis repositorios públicos. Respondo por ahí.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=20261231g">
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=20261231g">
-  <img src="assets/footer-light.svg?v=20261231g" alt="¿Construimos algo útil? Abrí un issue o un PR en cualquiera de mis repos." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=20261231h">
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=20261231h">
+  <img src="assets/footer-light.svg?v=20261231h" alt="¿Construimos algo útil? Abrí un issue o un PR en cualquiera de mis repos." width="100%">
 </picture>
